@@ -1,0 +1,109 @@
+{
+  "shape": [
+    100000,
+    9
+  ],
+  "missing_values": {
+    "gender": 0,
+    "age": 0,
+    "hypertension": 0,
+    "heart_disease": 0,
+    "smoking_history": 0,
+    "bmi": 0,
+    "HbA1c_level": 0,
+    "blood_glucose_level": 0,
+    "diabetes": 0
+  },
+  "duplicate_rows": 3854,
+  "class_distribution": {
+    "0": 91500,
+    "1": 8500
+  },
+  "numeric_summary": {
+    "age": {
+      "count": 100000.0,
+      "mean": 41.886,
+      "std": 22.517,
+      "min": 0.08,
+      "25%": 24.0,
+      "50%": 43.0,
+      "75%": 60.0,
+      "max": 80.0
+    },
+    "hypertension": {
+      "count": 100000.0,
+      "mean": 0.075,
+      "std": 0.263,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "heart_disease": {
+      "count": 100000.0,
+      "mean": 0.039,
+      "std": 0.195,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    },
+    "bmi": {
+      "count": 100000.0,
+      "mean": 27.321,
+      "std": 6.637,
+      "min": 10.01,
+      "25%": 23.63,
+      "50%": 27.32,
+      "75%": 29.58,
+      "max": 95.69
+    },
+    "HbA1c_level": {
+      "count": 100000.0,
+      "mean": 5.528,
+      "std": 1.071,
+      "min": 3.5,
+      "25%": 4.8,
+      "50%": 5.8,
+      "75%": 6.2,
+      "max": 9.0
+    },
+    "blood_glucose_level": {
+      "count": 100000.0,
+      "mean": 138.058,
+      "std": 40.708,
+      "min": 80.0,
+      "25%": 100.0,
+      "50%": 140.0,
+      "75%": 159.0,
+      "max": 300.0
+    },
+    "diabetes": {
+      "count": 100000.0,
+      "mean": 0.085,
+      "std": 0.279,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0
+    }
+  },
+  "categorical_values": {
+    "gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "smoking_history": [
+      "No Info",
+      "current",
+      "ever",
+      "former",
+      "never",
+      "not current"
+    ]
+  }
+}

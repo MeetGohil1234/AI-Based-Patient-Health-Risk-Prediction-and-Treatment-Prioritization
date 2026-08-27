@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block title %}New assessment{% endblock %}{% block content %}
+<div class="page-heading"><p class="eyebrow">Assessment intake</p><h1>Patient assessment</h1><p>Use anonymous identifiers only. All values are validated on the server.</p></div>
+<form method="post" class="form-panel"><div class="row g-3">
+<div class="col-md-4"><label class="form-label">Gender</label><select name="gender" class="form-select" required><option value="">Choose...</option><option>Female</option><option>Male</option><option>Other</option></select></div>
+<div class="col-md-4"><label class="form-label">Age</label><input name="age" type="number" min="0" max="120" step="0.1" class="form-control" required></div>
+<div class="col-md-4"><label class="form-label">Smoking history</label><select name="smoking_history" class="form-select" required><option value="">Choose...</option><option>never</option><option>former</option><option>current</option><option>ever</option><option>not current</option><option>No Info</option></select></div>
+<div class="col-md-4"><label class="form-label">Hypertension</label><select name="hypertension" class="form-select" required><option value="0">No</option><option value="1">Yes</option></select></div>
+<div class="col-md-4"><label class="form-label">Heart disease</label><select name="heart_disease" class="form-select" required><option value="0">No</option><option value="1">Yes</option></select></div>
+<div class="col-md-4"><label class="form-label">BMI</label><input name="bmi" type="number" min="10" max="80" step="0.1" class="form-control" required></div>
+<div class="col-md-6"><label class="form-label">HbA1c level</label><input name="hba1c_level" type="number" min="3" max="20" step="0.1" class="form-control" required></div>
+<div class="col-md-6"><label class="form-label">Blood glucose level</label><input name="blood_glucose_level" type="number" min="20" max="500" step="1" class="form-control" required></div>
+</div><button class="btn btn-primary mt-4" type="submit">Run assessment</button></form>
+{% endblock %}

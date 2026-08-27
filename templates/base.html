@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CareSignal{% endblock %}</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+<nav class="navbar navbar-expand-lg border-bottom bg-white"><div class="container">
+  <a class="navbar-brand fw-bold" href="{{ url_for('index') }}">CareSignal <span>decision support</span></a>
+  <div class="navbar-nav ms-auto"><a class="nav-link" href="{{ url_for('predict') }}">New assessment</a><a class="nav-link" href="{{ url_for('dashboard') }}">Analytics</a><a class="nav-link" href="{{ url_for('schedule') }}">Review queue</a><a class="nav-link" href="{{ url_for('patients') }}">History</a></div>
+</div></nav>
+<main class="container py-4">{% with messages = get_flashed_messages(with_categories=true) %}{% for category, message in messages %}<div class="alert alert-{{ category }}">{{ message }}</div>{% endfor %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer class="container pb-4 small text-secondary">Educational clinical review prototype. Predictions support review prioritization and are not diagnoses or treatment advice.</footer>
+{% block scripts %}{% endblock %}
+</body></html>

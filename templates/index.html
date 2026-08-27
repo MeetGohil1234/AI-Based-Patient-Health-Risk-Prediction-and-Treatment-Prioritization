@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}CareSignal{% endblock %}{% block content %}
+<section class="hero"><div><p class="eyebrow">AI-assisted clinical review</p><h1>Make the next review easier to see.</h1><p class="lead">A transparent educational prototype combining supervised risk estimation, fuzzy priority reasoning, and resource-aware scheduling.</p><a class="btn btn-primary" href="{{ url_for('predict') }}">Start assessment</a></div><div class="hero-mark">CS</div></section>
+<section class="workflow"><div><b>01</b><span>Patient data</span></div><div><b>02</b><span>Risk probability</span></div><div><b>03</b><span>Fuzzy priority</span></div><div><b>04</b><span>Review schedule</span></div></section>
+<div class="row g-4 mt-2"><div class="col-md-4"><div class="stat"><small>Assessments recorded</small><strong>{{ total }}</strong></div></div><div class="col-md-8"><div class="notice"><b>Scope note</b><br>Risk bands and scheduling weights are demonstration parameters. They have no clinical validation and must not replace professional judgment.</div></div></div>
+{% endblock %}

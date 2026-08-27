@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+Flask
+Flask-SQLAlchemy
+scikit-fuzzy
+networkx
+joblib
+scipy
+pytest
